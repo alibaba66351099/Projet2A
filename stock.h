@@ -1,4 +1,4 @@
-#ifndef STOCK_H
+//#ifndef STOCK_H
 #define STOCK_H
 
 #include <QString>

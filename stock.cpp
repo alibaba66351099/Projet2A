@@ -1,4 +1,4 @@
-#include "stock.h"
+//#include "stock.h"
 #include <QSqlQuery>
 #include <QDebug>
 #include <QObject>
