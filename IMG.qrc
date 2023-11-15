@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>Bag3.jpg</file>
+        <file>bag2.jpg</file>
+        <file>Bag_SmarFarm.jpg</file>
+    </qresource>
+</RCC>
